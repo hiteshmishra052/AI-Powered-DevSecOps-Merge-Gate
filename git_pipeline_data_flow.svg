@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="1100" height="850" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Arrowheads -->
+    <marker id="arr-gray"   markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#9ca3af"/></marker>
+    <marker id="arr-blue"   markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#3b82f6"/></marker>
+    <marker id="arr-teal"   markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#0d9488"/></marker>
+    <marker id="arr-purple" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#7c3aed"/></marker>
+    <marker id="arr-green"  markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#16a34a"/></marker>
+    <marker id="arr-red"    markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#dc2626"/></marker>
+    <marker id="arr-amber"  markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 Z" fill="#d97706"/></marker>
+    <!-- Drop shadow -->
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#00000018"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="850" fill="#f8fafc"/>
+
+  <!-- Title -->
+  <text x="550" y="38" text-anchor="middle" fill="#0f172a" font-size="20" font-weight="700" letter-spacing="0.5">Enterprise DevSecOps Merge Gate — Data Flow</text>
+  <text x="550" y="58" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">Pydantic · Rule Engine</text>
+  <line x1="32" y1="68" x2="1068" y2="68" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- ROW 1 — Sources (y 90-142) -->
+  <rect x="250" y="90" width="260" height="52" rx="8" fill="#fff" stroke="#3b82f6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="380" y="111" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">🚀 CI/CD Pipeline</text>
+  <text x="380" y="130" text-anchor="middle" fill="#64748b" font-size="10">GitHub Actions, GitLab CI, Jenkins</text>
+
+  <rect x="590" y="90" width="260" height="52" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="2" filter="url(#shadow)"/>
+  <text x="720" y="111" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">📄 Raw Vendor Docs</text>
+  <text x="720" y="130" text-anchor="middle" fill="#64748b" font-size="10">Sonar (Excel) · SBOM (Excel) · ZAP (HTML)</text>
+
+  <!-- Arrows to FastAPI -->
+  <line x1="380" y1="142" x2="490" y2="178" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="720" y1="142" x2="610" y2="178" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <!-- ROW 2 — FastAPI (y 180-242) -->
+  <rect x="80" y="180" width="940" height="62" rx="8" fill="#1e1b4b" filter="url(#shadow)"/>
+  <text x="550" y="217" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800" letter-spacing="1">User Interface</text>
+  
+  <line x1="550" y1="242" x2="550" y2="268" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- ROW 3 — Parsers (y 270-314) -->
+  <rect x="180" y="270" width="740" height="44" rx="6" fill="#fff" stroke="#7c3aed" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="180" y="270" width="6" height="44" rx="3" fill="#7c3aed"/>
+  <text x="200" y="289" fill="#5b21b6" font-size="11" font-weight="700">1 · Parsers (parsers.py)</text>
+  <text x="200" y="307" fill="#6b7280" font-size="10">Extracts Excel/HTML data into structured format · Identifies vulnerabilities and metrics</text>
+
+  <line x1="550" y1="314" x2="550" y2="338" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- ROW 4 — Models (y 340-384) -->
+  <rect x="180" y="340" width="740" height="44" rx="6" fill="#fff" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="180" y="340" width="6" height="44" rx="3" fill="#3b82f6"/>
+  <text x="200" y="359" fill="#1d4ed8" font-size="11" font-weight="700">2 · Pydantic Models (models.py)</text>
+  <text x="200" y="377" fill="#6b7280" font-size="10">Strictly typed schemas for validation · Ensures data integrity for Policy Engine</text>
+
+  <line x1="550" y1="384" x2="550" y2="408" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- ROW 5 — Policy Engine & LLM (y 410-508) -->
+  <rect x="80" y="410" width="600" height="98" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="80" y="410" width="6" height="98" rx="3" fill="#16a34a"/>
+  <text x="100" y="429" fill="#15803d" font-size="11" font-weight="700">3 · Policy Engine &amp; Risk Calculation (policy_engine.py)</text>
+  <text x="100" y="447" fill="#6b7280" font-size="10">• Applies Hard Rules (e.g., instant DO_NOT_MERGE on CRITICAL SBOM finding)</text>
+  <text x="100" y="462" fill="#6b7280" font-size="10">• Calculates Weighted Risk: Sonar (40%) + SBOM (30%) + ZAP (30%)</text>
+  <text x="100" y="477" fill="#6b7280" font-size="10">• Flags ambiguous policy violations for AI interpretation</text>
+
+  <!-- Interaction with AI -->
+  <line x1="680" y1="440" x2="720" y2="440" stroke="#0d9488" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <line x1="720" y1="460" x2="680" y2="460" stroke="#0d9488" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="700" y="435" text-anchor="middle" fill="#0f766e" font-size="9" font-weight="700">Context check</text>
+
+  <rect x="730" y="410" width="290" height="98" rx="6" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="730" y="410" width="6" height="98" rx="3" fill="#0d9488"/>
+  <text x="750" y="429" fill="#0f766e" font-size="11" font-weight="700">🧠 AI Agent Engine</text>
+  <text x="750" y="447" fill="#334155" font-size="11" font-weight="600">AI Model</text>
+  <text x="750" y="462" fill="#6b7280" font-size="10">Understands human context</text>
+  <text x="750" y="477" fill="#6b7280" font-size="10">(e.g., acceptable risk on test code)</text>
+
+  <line x1="380" y1="508" x2="380" y2="538" stroke="#d97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- ROW 6 — Decision Matrix (y 540-584) -->
+  <rect x="180" y="540" width="740" height="44" rx="6" fill="#fff" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="180" y="540" width="6" height="44" rx="3" fill="#f59e0b"/>
+  <text x="550" y="559" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">4 · Final Decision Matrix</text>
+  <text x="550" y="577" text-anchor="middle" fill="#6b7280" font-size="10">Calculates Final AI-Assisted Output Score</text>
+
+  <!-- Decision Paths -->
+  <line x1="550" y1="584" x2="550" y2="610" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="280" y1="610" x2="820" y2="610" stroke="#f59e0b" stroke-width="2"/>
+  
+  <line x1="280" y1="610" x2="280" y2="628" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="550" y1="610" x2="550" y2="628" stroke="#d97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="820" y1="610" x2="820" y2="628" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+
+  <!-- ROW 7 — Outcomes (y 630-686) -->
+  <!-- Merge -->
+  <rect x="180" y="630" width="200" height="56" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2" filter="url(#shadow)"/>
+  <text x="280" y="652" text-anchor="middle" fill="#15803d" font-size="13" font-weight="700">✅ MERGE</text>
+  <text x="280" y="670" text-anchor="middle" fill="#15803d" font-size="10">&lt; 40 Risk Score</text>
+
+  <!-- Review -->
+  <rect x="450" y="630" width="200" height="56" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+  <text x="550" y="652" text-anchor="middle" fill="#b45309" font-size="13" font-weight="700">⚠️ REVIEW</text>
+  <text x="550" y="670" text-anchor="middle" fill="#b45309" font-size="10">40 - 79 Risk Score</text>
+
+  <!-- Do Not Merge -->
+  <rect x="720" y="630" width="200" height="56" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2" filter="url(#shadow)"/>
+  <text x="820" y="652" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">❌ DO_NOT_MERGE</text>
+  <text x="820" y="670" text-anchor="middle" fill="#b91c1c" font-size="10">&gt;= 80 or Hard Fault</text>
+
+  <!-- Bottom Legend -->
+  <rect x="80" y="750" width="940" height="30" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="100" y="769" fill="#374151" font-size="10" font-weight="700">LEGEND:</text>
+  
+  <rect x="170" y="760" width="10" height="10" rx="2" fill="#fff" stroke="#3b82f6" stroke-width="1"/>
+  <text x="185" y="769" fill="#374151" font-size="9">Pipeline Input</text>
+  
+  <rect x="280" y="760" width="10" height="10" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1"/>
+  <text x="295" y="769" fill="#374151" font-size="9">Processing &amp; Logic</text>
+  
+  <rect x="410" y="760" width="10" height="10" rx="2" fill="#f0fdfa" stroke="#0d9488" stroke-width="1"/>
+  <text x="425" y="769" fill="#374151" font-size="9">LLM Node 🧠</text>
+
+  <rect x="520" y="760" width="10" height="10" rx="2" fill="#fff" stroke="#f59e0b" stroke-width="1"/>
+  <text x="535" y="769" fill="#374151" font-size="9">Final Decision Output</text>
+
+</svg>
